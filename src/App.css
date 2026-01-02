@@ -1,0 +1,20 @@
+.scrollbar-square::-webkit-scrollbar {
+  width: 6px; 
+  height: 6px; 
+}
+
+.scrollbar-square::-webkit-scrollbar-track {
+  background: transparent; 
+}
+
+.scrollbar-square::-webkit-scrollbar-thumb {
+  background-color: #10b981; 
+  border-radius: 0; 
+  border: 1px solid transparent; 
+  background-clip: content-box;
+}
+
+.scrollbar-square {
+  scrollbar-width: thin; 
+  scrollbar-color: #10b981 transparent; 
+}
